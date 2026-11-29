@@ -2,7 +2,7 @@
 
 ### Software Engineer | Backend Development | Data Engineering | Cloud & Automation
 
-I'm a Computer Science graduate from **UFERSA (Federal Rural University of the Semi-Arid)**, Brazil, with professional experience in software development, backend systems, data integration, and automation.
+I'm a Computer Science graduate from **UFERSA (Universidade Federal Rural do Semi-Árido)**, Brazil, with professional experience in software development, backend systems, data integration, and automation.
 
 I enjoy building reliable software solutions, working with databases, integrating systems, and exploring technologies that solve real-world problems.
 
